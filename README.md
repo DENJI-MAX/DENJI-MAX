@@ -81,7 +81,7 @@ Previous project version in the NIGHTHAWK series.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DENJI-MAX&bg_color=0d1117&color=ff9a52&line=ff7a18&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+<img src="https://ghchart.rshah.org/ff8a3d/DENJI-MAX" width="100%" alt="DENJI-MAX GitHub contribution calendar" />
 
 </div>
 
