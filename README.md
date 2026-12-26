@@ -68,8 +68,8 @@ Previous project version in the NIGHTHAWK series.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DENJI-MAX&show_icons=true&hide_border=true&theme=transparent&title_color=ff8a3d&icon_color=ff8a3d&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DENJI-MAX&layout=compact&hide_border=true&theme=transparent&title_color=ff8a3d&text_color=c9d1d9" alt="Top languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DENJI-MAX&theme=github_dark" alt="GitHub statistics" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DENJI-MAX&theme=github_dark" alt="Most used languages" />
 
 <br/>
 
