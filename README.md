@@ -1,10 +1,10 @@
 <!-- ===================== HERO ===================== -->
 <div align="center">
 
-<img src="./assets/denji-max-banner.svg" width="100%" alt="DENJI-MAX Enterprise Cybersecurity banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090909,45:211006,100:ff7a18&text=DENJI-MAX&fontColor=ffffff&fontSize=58&fontAlignY=45&desc=CYBERSECURITY%20%7C%20PYTHON%20%7C%20SOFTWARE&descAlignY=68&descSize=15&animation=fadeIn" width="100%" alt="Animated DENJI-MAX banner" />
 
 <a href="https://github.com/DENJI-MAX">
-  <p><strong>BUILD WITH CURIOSITY · UNDERSTAND THE SYSTEM · MAKE TECHNOLOGY MORE SECURE</strong></p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=650&lines=Build+with+curiosity.;Understand+the+system.;Make+technology+more+secure." alt="Animated typing text" />
 </a>
 
 <br/>
@@ -95,6 +95,6 @@ Previous project version in the NIGHTHAWK series.
 
 <sub>Stay curious. Build responsibly. Keep learning.</sub>
 
-<img src="./assets/denji-max-banner.svg" width="100%" alt="DENJI-MAX footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:090909&height=100&section=footer" width="100%" alt="Animated footer" />
 
 </div>
