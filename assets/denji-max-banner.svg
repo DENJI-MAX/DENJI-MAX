@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080a0d"/><stop offset=".58" stop-color="#17100c"/><stop offset="1" stop-color="#351707"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff6a00" stop-opacity="0"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ff8a3d" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<path d="M0 235L250 70 390 160 560 35 760 180 980 65 1200 210" fill="none" stroke="#ff7a18" stroke-opacity=".20" stroke-width="2"/>
+<path d="M0 260H1200" stroke="url(#line)" stroke-width="2"/>
+<g fill="none" stroke="#ff8a3d" stroke-opacity=".7" stroke-width="2"><path d="M70 55h100M70 55v45M1130 55h-100M1130 55v45M70 245h100M70 245v-45M1130 245h-100M1130 245v-45"/></g>
+<g fill="#ff8a3d" opacity=".8"><circle cx="1050" cy="95" r="3"/><circle cx="1080" cy="95" r="3"/><circle cx="1110" cy="95" r="3"/><circle cx="90" cy="190" r="3"/><circle cx="120" cy="190" r="3"/></g>
+<text x="600" y="130" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="5">DENJI-MAX</text>
+<text x="600" y="178" text-anchor="middle" fill="#ff9a52" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="5">CYBERSECURITY  /  PYTHON  /  SOFTWARE</text>
+<text x="600" y="218" text-anchor="middle" fill="#aeb6c2" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">OBSERVE · UNDERSTAND · BUILD · SECURE</text>
+</svg>
