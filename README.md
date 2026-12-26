@@ -31,21 +31,26 @@ I enjoy turning ideas into practical tools, learning how systems work, and build
 
 ## 02 / FEATURED WORK
 
-<div align="center">
+### 🦅 [NIGHTHAWK SECURITY](https://github.com/DENJI-MAX/NIGHTHAWK-SECURITY-3.2)
 
-<a href="https://github.com/DENJI-MAX/NIGHTHAWK-SECURITY-3.2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DENJI-MAX&repo=NIGHTHAWK-SECURITY-3.2&theme=transparent&hide_border=true&title_color=ff8a3d&icon_color=ff8a3d" alt="NIGHTHAWK SECURITY" />
-</a>
-<a href="https://github.com/DENJI-MAX/NIGHTHAWK-X">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DENJI-MAX&repo=NIGHTHAWK-X&theme=transparent&hide_border=true&title_color=ff8a3d&icon_color=ff8a3d" alt="NIGHTHAWK-X" />
-</a>
+Security assessment project focused on organized workflows, useful tooling, and clear reporting.
 
-<a href="https://github.com/DENJI-MAX/-NIGHTHAWK-X-3.0.0">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DENJI-MAX&repo=-NIGHTHAWK-X-3.0.0&theme=transparent&hide_border=true&title_color=ff8a3d&icon_color=ff8a3d" alt="NIGHTHAWK X 3.0" />
-</a>
+[![Repository](https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX/NIGHTHAWK-SECURITY-3.2)
 
-</div>
+### ⚡ [NIGHTHAWK-X](https://github.com/DENJI-MAX/NIGHTHAWK-X)
 
+An earlier NIGHTHAWK project. Visit the repository for its source code and documentation.
+
+[![Repository](https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX/NIGHTHAWK-X)
+
+### 🛡️ [NIGHTHAWK X 3.0](https://github.com/DENJI-MAX/-NIGHTHAWK-X-3.0.0)
+
+Previous project version in the NIGHTHAWK series.
+
+[![Repository](https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX/-NIGHTHAWK-X-3.0.0)
+
+---
+ 
 ## 03 / TECH STACK
 
 <div align="center">
