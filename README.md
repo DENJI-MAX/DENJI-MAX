@@ -31,6 +31,12 @@ I enjoy turning ideas into practical tools, learning how systems work, and build
 
 ## 02 / FEATURED WORK
 
+### 📷 [CAMXPLOIT PRO 4.0](https://github.com/DENJI-MAX/CamXploit)
+
+Bavon Security Edition: a Python-based CCTV security assessment toolkit featuring an interactive terminal panel, device fingerprinting, configuration findings, protocol checks, risk summaries, and HTML/JSON/CSV reporting.
+
+[![Repository](https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX/CamXploit)
+
 ### 🦅 [NIGHTHAWK SECURITY](https://github.com/DENJI-MAX/NIGHTHAWK-SECURITY-3.2)
 
 Security assessment project focused on organized workflows, useful tooling, and clear reporting.
@@ -50,7 +56,7 @@ Previous project version in the NIGHTHAWK series.
 [![Repository](https://img.shields.io/badge/OPEN%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX/-NIGHTHAWK-X-3.0.0)
 
 ---
- 
+
 ## 03 / TECH STACK
 
 <div align="center">
@@ -91,7 +97,7 @@ Previous project version in the NIGHTHAWK series.
 
 [![GitHub](https://img.shields.io/badge/Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DENJI-MAX?tab=repositories)
 
-**DENJI-MAX · NIGHTHAWK**
+**DENJI-MAX · NIGHTHAWK · CAMXPLOIT**
 
 <sub>Stay curious. Build responsibly. Keep learning.</sub>
 
